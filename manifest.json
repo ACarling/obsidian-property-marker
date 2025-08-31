@@ -1,11 +1,11 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "property-marker",
+	"name": "Property Marker",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Display a selected property next to your notes in the file explorer.",
+	"author": "Aidan Carling",
+	"authorUrl": "https://acarling.au",
+	"fundingUrl": "https://acarling.au",
 	"isDesktopOnly": false
 }

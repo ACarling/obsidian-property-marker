@@ -6,3 +6,27 @@ available in the app when your plugin is enabled.
 If your plugin does not need CSS, delete this file.
 
 */
+.tree-item-self.nav-file-title {
+    display: flex;
+    justify-content: space-between;
+}
+.tree-item-inner.nav-file-title-content {
+    width: 100%;
+}
+.nav-injected-box {
+    text-wrap: nowrap;
+    max-width: var(--injected-box-width);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex-shrink: 0;
+
+    background-color: var(--background-modifier-hover);
+    border-radius: var(--radius-s);
+    font-size: 9px;
+    font-weight: var(--font-semibold);
+    letter-spacing: 0.05em;
+    line-height: var(--line-height-normal);
+    margin-inline-start: auto;
+    padding: 0 var(--size-4-1);
+    align-self: center;
+}
